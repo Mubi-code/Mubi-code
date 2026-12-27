@@ -16,9 +16,12 @@ solving problems, and continuously improving my skills.
 - HTML5
 - CSS3
 - JavaScript
+- ReactJS
+- NodeJS
 - C++
 - Java
 - SQL
+- PHP
 
 ## 🎯 My Goals
 - Build real-world web applications
